@@ -1,120 +1,122 @@
-@media (max-width:768px) {
-    .center {
-        text-align: center;
-        justify-self: center;
-    }
+@media (max-width: 768px) {
+  .center {
+    text-align: center;
+    justify-self: center;
+  }
 }
 
-@media (max-width:7px) {
-    .center {
-        text-align: center;
-        justify-self: center;
-    }
+@media (max-width: 7px) {
+  .center {
+    text-align: center;
+    justify-self: center;
+  }
 }
 
-@media (max-width:819px) {
-    .font {
-        font-size: 13px;
-    }
+@media (max-width: 819px) {
+  .font {
+    font-size: 13px;
+  }
 }
 
-@media (max-width:383px) {
-    .center {
-        text-align: center;
-        justify-content: center;
-    }
+@media (max-width: 383px) {
+  .center {
+    text-align: center;
+    justify-content: center;
+  }
 
-    .font {
-        text-align: center;
-    }
+  .font {
+    text-align: center;
+  }
 }
-
 
 .text-gredinat {
-    background-image: linear-gradient(green, blue);
-    color: transparent;
-    background-clip: text;
+  background-image: linear-gradient(green, blue);
+  color: transparent;
+  background-clip: text;
 }
 
-
 @media (max-width: 1325px) {
-    .floating-card {
-        position: static !important;
-        margin-top: 2rem !important;
-        width: 100% !important;
-        max-width: 100% !important;
-    }
+  .floating-card {
+    position: static !important;
+    margin-top: 2rem !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
 }
 
 @media (max-width: 767.98px) {
-    .floating-card {
-        margin-top: 1.5rem !important;
-    }
+  .floating-card {
+    margin-top: 1.5rem !important;
+  }
 }
 
 /* Slider */
 
-.d-block-8{
-    width: 400px;
+.d-block-8 {
+  width: 400px;
 }
 
-@media (max-width:1200px){
-    .d-block-7{
-        display: none;
-    }
-    .d-block-6{
-        display: none;
-    }
+@media (max-width: 1200px) {
+  .d-block-7 {
+    display: none;
+  }
+  .d-block-6 {
+    display: none;
+  }
 }
-@media (max-width:1035px){
-    .d-block-5{
-        display: none;
-    }
+@media (max-width: 1035px) {
+  .d-block-5 {
+    display: none;
+  }
 }
-@media (max-width:920px){
-    .d-block-4{
-        display: none;
-    }
+@media (max-width: 920px) {
+  .d-block-4 {
+    display: none;
+  }
 }
-@media (max-width:800px){
-    .d-block-3{
-        display: none;
-    }
+@media (max-width: 800px) {
+  .d-block-3 {
+    display: none;
+  }
 }
-@media (max-width:680px){
-    .d-block-8{
-
-       width: 345px;
-    }
+@media (max-width: 680px) {
+  .d-block-8 {
+    width: 345px;
+  }
 }
-@media (max-width:616px){
-    .d-block-8{
-
-       width: 292px;
-    }
+@media (max-width: 616px) {
+  .d-block-8 {
+    width: 292px;
+  }
 }
 /* Default width for detail image */
 .d-block-8 {
-    width: 400px;
+  width: 400px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: brightness(0);
 }
 
 /* Responsive resizing for .d-block-8 on smaller screens */
 @media (max-width: 680px) {
-    .d-block-8 {
-        width: 345px;
-    }
+  .d-block-8 {
+    width: 345px;
+  }
 }
 
 @media (max-width: 616px) {
-    .d-block-8 {
-        width: 292px;
-    }
+  .d-block-8 {
+    width: 292px;
+  }
 }
-
 
 @media (max-width: 574px) {
   /* Hide everything by default */
-  .d-block-1, .d-block-2, .d-block-8 {
+  .d-block-1,
+  .d-block-2,
+  .d-block-8 {
     display: none !important;
   }
 
@@ -126,7 +128,7 @@
   .carousel-item:nth-of-type(5) .d-block-1,
   .carousel-item:nth-of-type(5) .d-block-2 {
     display: block !important;
-     margin: 0 auto;
+    margin: 0 auto;
   }
 
   /* Show Detail 1, 2, 3 only in slides 2, 4, 6 */
@@ -144,10 +146,3 @@
     height: auto;
   }
 }
-
-
-
-
-
-
-
